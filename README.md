@@ -20,3 +20,11 @@ A one-page site with a working phone in the middle that shows the Sky Eye app. O
   ```
 - Drone model or splash flight changed: update `js/drone.js` and `flight()` in `js/app.js` to match.
 - Services, palettes or pricing settings changed: update `js/data.js`.
+
+## Hosting
+This folder is published on its own to the GitHub repo `LostRunes/sky-eye-mock`, so it can be hosted with GitHub
+Pages (Settings > Pages > Deploy from a branch > `main`, folder `/ (root)`). Any static host works: there's no
+build step. To publish changes from the app project:
+```
+git subtree push --prefix mock git@github.com:LostRunes/sky-eye-mock.git main
+```
