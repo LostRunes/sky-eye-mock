@@ -26,5 +26,5 @@ This folder is published on its own to the GitHub repo `LostRunes/sky-eye-mock`,
 Pages (Settings > Pages > Deploy from a branch > `main`, folder `/ (root)`). Any static host works: there's no
 build step. To publish changes from the app project:
 ```
-git subtree push --prefix mock git@github.com:LostRunes/sky-eye-mock.git main
+git subtree push --prefix mock https://github.com/LostRunes/sky-eye-mock.git main
 ```
