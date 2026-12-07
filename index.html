@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sky Eye · interactive app mock</title>
+<meta name="description" content="Book a drone, a pilot, or both. An interactive mock of the Sky Eye app by Sky Eye Technology, Bhubaneswar.">
+<link rel="icon" href="assets/logo_mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://ik.imagekit.io">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,400..600,0..1,0&display=block">
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brandmark" href="#top" aria-label="Sky Eye home"><span class="logo-img" style="--c:var(--ink);height:22px;width:42px"></span><span>Sky Eye</span></a>
+  <nav class="toplinks" aria-label="Sections">
+    <a href="#tour">Tour</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#services">Services</a>
+    <a href="#pilots">Pilots</a>
+    <a href="#status">Status</a>
+  </nav>
+  <div class="top-tools">
+    <div class="langs" role="group" aria-label="App language">
+      <button data-lang="en" class="on">EN</button><button data-lang="hi">हि</button><button data-lang="or">ଓ</button>
+    </div>
+    <button class="theme-btn" id="themeBtn" aria-label="Change theme" aria-expanded="false"><span class="ms">palette</span></button>
+    <div class="theme-pop" id="themePop" hidden></div>
+  </div>
+</header>
+
+<main id="top">
+  <div class="stage">
+    <div class="stage-copy">
+      <section class="hero">
+        <p class="eyebrow"><span class="live-dot"></span>Bhubaneswar first · Odisha</p>
+        <h1 class="hero-title">
+          <span class="ht-line">Book a drone,</span>
+          <span class="ht-line">a pilot, or both,</span>
+          <span class="ht-line">for <span class="ht-swap"><span class="ht-word" id="heroWord">crop spraying</span></span></span>
+        </h1>
+        <p class="hero-lead">Sky Eye is a marketplace app by Sky Eye Technology. Customers see a clear price and book verified drone crews. Certified pilots sign up in the app and get jobs near them.</p>
+        <div class="hero-cta">
+          <button class="cta primary" id="tryBtn"><span class="ms">touch_app</span> Try the app</button>
+          <a class="cta ghost" href="#tour">Take the tour <span class="ms">south</span></a>
+        </div>
+        <dl class="facts">
+          <div><dt>Services</dt><dd>9</dd></div>
+          <div><dt>Booking modes</dt><dd>3</dd></div>
+          <div><dt>Languages</dt><dd>3</dd></div>
+          <div><dt>Colour themes</dt><dd>5</dd></div>
+        </dl>
+      </section>
+
+      <section class="tour" id="tour" aria-label="App tour">
+        <header class="tour-head">
+          <p class="kicker">Tour</p>
+          <h2>Eight screens, one phone</h2>
+          <p>Scroll and the phone follows. Everything on it works: tap, search, switch themes and languages, fill in the pilot form. Steps marked <span class="chip-next">Next</span> are a preview of what gets built next. The APK doesn't have them yet.</p>
+        </header>
+
+        <article class="step" data-step="splash">
+          <span class="step-ic"><span class="ms">flight_takeoff</span></span>
+          <h3>A drone flies in to open the app</h3>
+          <p>The app's 3D drone flies in over a live sky, turns to face you, hovers under the logo, then flies at the screen. The sky turns to dusk with the dark theme. Tap to skip.</p>
+          <button class="step-btn" data-show="splash">Play the splash <span class="ms">arrow_forward</span></button>
+        </article>
+
+        <article class="step" data-step="home">
+          <span class="step-ic"><span class="ms">home</span></span>
+          <h3>Guests can browse straight away</h3>
+          <p>There's no sign-in wall. Home shows the three ways to book (rent a drone, find a pilot, or get both), Sky Eye's services with photos, and the rule that every pilot and drone is checked before they fly.</p>
+          <button class="step-btn" data-show="home">Show Home <span class="ms">arrow_forward</span></button>
+        </article>
+
+        <article class="step" data-step="explore">
+          <span class="step-ic"><span class="ms">explore</span></span>
+          <h3>Nine services, from spraying to light shows</h3>
+          <p>Search, or filter by <b>Instant book</b> (standard jobs with a fixed price) or <b>Request a quote</b> (surveys and inspections priced for the site). The services and photos come from skyeyetechnology.in.</p>
+          <button class="step-btn" data-show="explore">Show Explore <span class="ms">arrow_forward</span></button>
+        </article>
+
+        <article class="step" data-step="service">
+          <span class="step-ic"><span class="ms">agriculture</span></span>
+          <h3>One page per service</h3>
+          <p>Each page shows what you get, how it works and the three booking modes. It also says plainly that <b>a booking is not flight permission</b>: the pilot still gets Digital Sky permission before flying.</p>
+          <button class="step-btn" data-show="service">Show a service <span class="ms">arrow_forward</span></button>
+        </article>
+
+        <article class="step" data-step="book">
+          <span class="step-ic"><span class="ms">receipt_long</span></span>
+          <h3>See the full price before you book <span class="chip-next">Next</span></h3>
+          <p>Pick a verified crew, a date and an amount, and see every rupee: base price, travel beyond 25 km, permit handling, platform fee and GST. Sign-in is asked for only at this point. The money is held until the job is done.</p>
+          <button class="step-btn" data-show="book">Show booking <span class="ms">arrow_forward</span></button>
+        </article>
+
+        <article class="step" data-step="bookings">
+          <span class="step-ic"><span class="ms">event_note</span></span>
+          <h3>Track every job <span class="chip-next">Next</span></h3>
+          <p>Bookings follow each job from request to result: paid, crew confirmed, airspace checked, flying, done. Saved keeps the services and crews you like.</p>
+          <button class="step-btn" data-show="bookings">Show Bookings <span class="ms">arrow_forward</span></button>
+        </article>
+
+        <article class="step" data-step="pilot">
+          <span class="step-ic"><span class="ms">badge</span></span>
+          <h3>Pilots register in the app</h3>
+          <p>A certified pilot fills in a four-step form: about you, licence (RPC), the work you want, then review. Answers are saved on the phone as you type. The application goes to Sky Eye to check, and the pilot can't be booked until that's done.</p>
+          <button class="step-btn" data-show="pilot">Show pilot sign-up <span class="ms">arrow_forward</span></button>
+        </article>
+
+        <article class="step" data-step="profile">
+          <span class="step-ic"><span class="ms">palette</span></span>
+          <h3>Five themes, three languages</h3>
+          <p>Eucalyptus, Oat Milk, Vintage Rose, Deep Teal (dark) and Monochrome. The app is in English, Hindi and Odia. Switch them here or at the top of this page: the whole page follows.</p>
+          <button class="step-btn" data-show="profile">Show Profile <span class="ms">arrow_forward</span></button>
+        </article>
+      </section>
+    </div>
+
+    <aside class="phone-col" id="demo" aria-label="Interactive app demo">
+      <div class="phone-controls">
+        <div class="seg" role="tablist" aria-label="Who is using the app">
+          <span class="seg-ind"></span>
+          <button role="tab" data-role="customer" aria-selected="true">Customer</button>
+          <button role="tab" data-role="pilot" aria-selected="false">Pilot</button>
+        </div>
+        <button class="pc-btn" id="restartBtn" aria-label="Restart from the splash" title="Restart from the splash"><span class="ms">restart_alt</span></button>
+      </div>
+      <div class="phone-wrap" id="phoneWrap">
+        <div class="callout c1" id="callout1"><span class="ms">verified</span><span>RPC + UIN checked</span></div>
+        <div class="callout c2" id="callout2"><span class="ms">currency_rupee</span><span id="callout2Text">Full price before booking</span></div>
+        <div class="phone">
+          <div class="phone-screen">
+            <div class="app" id="app" lang="en">
+              <div class="statusbar"><span class="sb-time">9:41</span><span class="sb-icons"><span class="ms">signal_cellular_alt</span><span class="ms">wifi</span><span class="batt"></span></span></div>
+              <div class="island"></div>
+              <div class="layers"></div>
+              <div class="overlay" hidden></div>
+              <div class="toast" hidden></div>
+              <div class="home-ind"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="phone-hint"><span class="ms">info</span> Crews, rates and bookings are dummy data</p>
+    </aside>
+  </div>
+
+  <section class="band" id="pricing">
+    <div class="band-copy">
+      <p class="kicker">Pricing</p>
+      <h2>Every rupee shown before you book</h2>
+      <p>Sky Eye sets a standard rate per service, so customers don't have to haggle. The total is worked out the same way as in the app's database: base price, then travel beyond the first 25 km, permit handling, a 12% platform fee and 18% GST.</p>
+      <p class="small muted">The rates here are dummy rates. Real ones will come from Sky Eye's rate cards for Bhubaneswar.</p>
+    </div>
+    <div class="calc" id="calc">
+      <label class="calc-row"><span>Service</span><select id="calcSvc"></select></label>
+      <label class="calc-row"><span id="calcQtyLabel">Acres</span><input type="range" id="calcQty" min="1" max="100" value="12"><output id="calcQtyOut">12</output></label>
+      <label class="calc-row"><span>Crew distance</span><input type="range" id="calcKm" min="0" max="80" value="31"><output id="calcKmOut">31 km</output></label>
+      <div class="calc-lines" id="calcLines"></div>
+    </div>
+  </section>
+
+  <section class="band services" id="services">
+    <div class="band-head">
+      <p class="kicker">Services</p>
+      <h2>What Sky Eye flies</h2>
+      <p>The nine services in the app, with photos from Sky Eye's own work. Skyvertising (aerial advertising) is left out of the app for now.</p>
+    </div>
+    <div class="svc-grid" id="svcGrid"></div>
+  </section>
+
+  <section class="band trust-band">
+    <div class="band-head">
+      <p class="kicker">Trust and compliance</p>
+      <h2>Checked before they fly</h2>
+    </div>
+    <div class="trust-grid">
+      <div class="tg"><span class="ms">badge</span><b>Pilot certificate (RPC)</b><p>Every pilot needs a DGCA Remote Pilot Certificate. It is checked before they can take a job.</p></div>
+      <div class="tg"><span class="ms">flight</span><b>Drone UIN</b><p>Every drone needs a Unique Identification Number from Digital Sky before it can be listed.</p></div>
+      <div class="tg"><span class="ms">map</span><b>Airspace zone</b><p>Green, yellow and red zones are hard rules. A crew that isn't allowed to fly there doesn't show up at all.</p></div>
+      <div class="tg"><span class="ms">lock</span><b>Payment held</b><p>The customer's money is held until the job is done. Then the crew is paid.</p></div>
+    </div>
+    <p class="fineprint"><span class="ms">info</span> A booking confirmation is never flight permission. The pilot gets permission through Digital Sky and checks the zone before every flight.</p>
+  </section>
+
+  <section class="band pilots" id="pilots">
+    <div class="band-copy">
+      <p class="kicker">For pilots</p>
+      <h2>Fly with Sky Eye</h2>
+      <p>Certified pilots apply in the app in about five minutes. Sky Eye checks their RPC and ID, and then they go live and get booked across Odisha. Pilots without an RPC yet can train with Sky Eye's drone courses in Bhubaneswar.</p>
+      <ol class="mini-steps"><li><b>1</b>Apply in the app</li><li><b>2</b>Sky Eye checks the RPC and ID</li><li><b>3</b>Go live and get booked</li></ol>
+      <button class="cta primary" data-show="pilot"><span class="ms">badge</span> Try the pilot form</button>
+    </div>
+    <div class="course-row" id="courseRow"></div>
+  </section>
+
+  <section class="band status-band" id="status">
+    <div class="band-head">
+      <p class="kicker">Status · December 2026</p>
+      <h2>What's built, and what's next</h2>
+    </div>
+    <div class="status-grid">
+      <div class="st-col done"><h3><span class="ms">check_circle</span> In the Android app now</h3><ul>
+        <li>Splash with the 3D drone, welcome pages, 5 colour themes, English, Hindi and Odia</li>
+        <li>Home, Explore with search and filters, and a page for each of the 9 services</li>
+        <li>Pilot sign-up: intro page and four-step form, sent to Sky Eye once signed in</li>
+        <li>Sign-in screens (phone OTP, Google, email); they still need connecting</li>
+        <li>Database live on Supabase: listings, bookings, payments, reviews, verification rules, price breakdown</li>
+      </ul></div>
+      <div class="st-col next"><h3><span class="ms">pending</span> Next</h3><ul>
+        <li>Listings from real crews, with the price breakdown and booking (shown here as a preview)</li>
+        <li>Payments with Razorpay (UPI, money held until done) and the Bookings and Saved tabs</li>
+        <li>Pilot document upload (RPC scan, ID), and sign-up for drone owners and dealers</li>
+        <li>Admin panel to check pilots and drones, and notifications on WhatsApp and push</li>
+        <li>Maps, "near me" search and the airspace zone check</li>
+      </ul></div>
+    </div>
+  </section>
+
+  <section class="band stack">
+    <div class="band-head">
+      <p class="kicker">Under the hood</p>
+      <h2>What the real app runs on</h2>
+    </div>
+    <div class="stack-grid">
+      <div class="sg-item"><span class="ms">phone_iphone</span><b>Flutter 3.38</b><p>One codebase for Android and iOS. Riverpod for state, go_router for the five tabs.</p></div>
+      <div class="sg-item"><span class="ms">database</span><b>Supabase</b><p>Postgres with row-level security, PostGIS for distance, and storage for documents and photos.</p></div>
+      <div class="sg-item"><span class="ms">verified_user</span><b>Rules in the database</b><p>Verification, price breakdown and booking status are enforced on the server, not just in the app.</p></div>
+      <div class="sg-item"><span class="ms">translate</span><b>3 languages</b><p>English, Hindi and Odia. Hindi and Odia are awaiting a review by native speakers.</p></div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <span class="logo-img" style="--c:var(--ink);height:16px;width:31px"></span>
+  <span>Sky Eye · interactive mock by Sky Eye Technology Pvt. Ltd., Bhubaneswar. Crews, rates, bookings and people are dummy data. The Android APK comes with this mock.</span>
+  <a href="https://skyeyetechnology.in" target="_blank" rel="noopener">skyeyetechnology.in</a>
+</footer>
+
+<script src="js/strings.js"></script>
+<script src="js/data.js"></script>
+<script src="js/drone.js"></script>
+<script src="js/sky.js"></script>
+<script src="js/app.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
