@@ -1,6 +1,6 @@
 /* Sky Eye phone app (mock). Mirrors the Flutter screens: splash, welcome, sign-in, the five tabs
-   (Home, Explore, Bookings, Saved, Profile), service pages, pilot registration, and a preview of
-   the booking flow that is not built in the app yet. Strings come from the app's ARB files. */
+   (Home, Explore, Bookings, Saved, Profile), service pages, pilot registration and the booking flow
+   (with dummy crews and bookings). Strings come from the app's ARB files. */
 (function () {
   const app = document.getElementById('app');
   const layers = app.querySelector('.layers');
@@ -260,7 +260,8 @@
     </div>`;
   };
 
-  /* Booking flow: a PREVIEW of the next stage. The app currently shows a Call / WhatsApp sheet here. */
+  /* Booking flow with dummy crews. The app books real, verified crews from Supabase; with none listed
+     yet it offers Call / WhatsApp instead. Online payment (Razorpay) isn't in the app yet. */
   screens.book = () => {
     const b = S.book;
     const s = bySlug[b.slug];
@@ -273,7 +274,7 @@
     const days = ['Mon 15', 'Tue 16', 'Wed 17', 'Thu 18', 'Fri 19'];
     const times = ['6:30 AM', '9:00 AM', '4:00 PM'];
     return `<div class="screen page book"><div class="scroll pad has-bottom">
-      <div class="row">${backBtn()}<span class="grow"></span><span class="demo-tag big">Preview · not in the app yet</span></div>
+      <div class="row">${backBtn()}<span class="grow"></span><span class="demo-tag big">dummy crews</span></div>
       <h1 class="big">${instant ? t('bookNow') : t('quickQuote')}</h1>
       <p class="muted">${svcName(s)} · ${t(modeKeys[b.mode].tag)}</p>
       <h3 class="h3">Choose a verified crew</h3>
@@ -302,7 +303,7 @@
       </div>
       <div class="note">${ic('info')}<p>${t('permitNote')}</p></div>
     </div>
-    <div class="bottom-bar"><button class="btn ink block" data-act="confirmBooking">${instant ? `Confirm and pay ${inr(q.total)}` : 'Send quote request'}</button></div></div>`;
+    <div class="bottom-bar"><button class="btn ink block" data-act="confirmBooking">${instant ? `${t('bookConfirm')} · ${inr(q.total)}` : t('bookSendRequest')}</button></div></div>`;
   };
 
   const statusInfo = {

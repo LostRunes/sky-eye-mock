@@ -5,7 +5,7 @@ A one-page site with a working phone in the middle that shows the Sky Eye app. O
 ## What's real and what's dummy
 - **From the app:** the screens, the strings (`js/strings.js`, generated from `lib/l10n/*.arb` in English, Hindi and Odia), the five palettes, the Outfit font and logo (`assets/`), the 9 services and their photos, the 3D drone (`js/drone.js`, ported from `lib/core/widgets/drone_3d.dart`) and the splash sky (`js/sky.js`, ported from `shaders/sky.frag`).
 - **Pricing:** `SE.quote` in `js/data.js` follows `public.fill_price` in the Supabase schema.
-- **Dummy:** crews, rates, bookings, saved items and the signed-in user. The booking flow, Bookings and Saved are a preview of the next stage; the APK doesn't have them yet. Sign-in accepts any number and any 6-digit code.
+- **Dummy:** crews, rates, bookings, saved items and the signed-in user. The APK has the booking flow and Bookings tab too, but books only real crews, and none are listed yet; Saved and online payment are a preview of the next stage. Sign-in accepts any number and any 6-digit code.
 
 ## Links to a screen
 `index.html#show=explore&theme=deepTeal&lang=or`
